@@ -38,5 +38,6 @@ A pair of IR LEDs can be used as motion detectors. The first IR LED is wired to 
 ### Coin Sorting and Counting Bank
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQt5xHnrOHCRHjnqCGHIeAr3Rnp0E2t_4j7zFGoiK1v58RU4r15)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTnKNTR9neKOxPwylixdIWsA1-a0BROsH4yXS07rxuOe5cOq4Hw)
 
 
