@@ -1,11 +1,10 @@
 
 
-                                        counting and storing notes
-                                                      |
-                                                      |
-           -----------------------------------------------------------------------------------------------
+                                       ** counting and storing notes**
+                                                      
+                                                      
            |                                         |                                          |              
-   | notes handling |  | display amount |  |noication system |  || working mechanism |
+   | notes handling |  | display amount |  |notification system |  || working mechanism |
 
            |-->provision of|-->display individual   |-->notify on |-->start and stop
            |     slots for |amount  |   completely filling|mechanism
