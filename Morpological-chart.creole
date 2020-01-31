@@ -1,0 +1,20 @@
+
+
+                                        counting and storing notes
+                                                      |
+                                                      |
+           -----------------------------------------------------------------------------------------------
+           |                                         |                                          |              
+   | notes handling |  | display amount |  |noication system |  || working mechanism |
+
+           |-->provision of|-->display individual   |-->notify on |-->start and stop
+           |     slots for |amount  |   completely filling|mechanism
+           |     taking notes|-->display of total | of notes|-->collection and detection
+           |-->one by one    |amount |-->notify on detection|of notes properly
+           |      taking of note|-->display of | of fake and defective
+           |-->provision for |       different notes |
+           |      collecting note           
+
+
+
+
