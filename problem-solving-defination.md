@@ -1,13 +1,4 @@
 Welcome to the problem-definition-phase wiki!
-##Questions and Answer
-|questions|answer|objective/funtions/constraint|
-|-|-|-|
-|should the machine be automatic or manual?|the machine should be automated in counting the notes|objective|
-|what should be the approximate size of the machine|the machine should be approximately 4 inch in breadth, 5 inch in height, 10 inch in length and should not exceed more than this|constraint|
-|should the machine be user friendly?|yes|  objective|
-|whether it should detect defective and fake notes|yes|objective|
-|what is your budget|it should not exceed more than rupees 2000|constraint|
-|what kind of lock up you need|manual|objective|
 
 
 
