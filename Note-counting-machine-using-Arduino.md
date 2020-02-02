@@ -1,4 +1,4 @@
-# DIY Coin Sorting and Counting Bank From Cardboard
+# DIY note Sorting and Counting Bank From Cardboard
 
  ## COMPONENTS AND SUPPLIES
 ### 1. Arduino nano R3.                          ________  1
@@ -16,7 +16,7 @@
 
 
 ## ABOUT THIS PROJECT
-The coin is inserted and then sorted through the slider and hole. Whenever IR sensor detects coin, it will send an infrared signal to the IR sensor. The IR sensor will receive this signal and give it to the Arduino.
+The note is inserted and then sorted through the slider and note inserting slot. Whenever IR sensor detects note, it will send an infrared signal to the IR sensor. The IR sensor will receive this signal and give it to the Arduino.
 
 
 ## How Does IR Sensor Work?
@@ -35,7 +35,7 @@ A pair of IR LEDs can be used as motion detectors. The first IR LED is wired to 
 
 
 ## SCHEMATICS
-### Coin Sorting and Counting Bank
+### note Sorting and Counting Bank
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQt5xHnrOHCRHjnqCGHIeAr3Rnp0E2t_4j7zFGoiK1v58RU4r15)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTnKNTR9neKOxPwylixdIWsA1-a0BROsH4yXS07rxuOe5cOq4Hw)
