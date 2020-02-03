@@ -13,10 +13,10 @@ Welcome to the problem-definition-phase wiki!
 |7.should be machine user friendly?|yes, it should be user friendly|constraint|
 |8.should the piggy bank display the total amount present inside it?|yes, it should be able to display the total amount|funtions|
 |9.where should the lock up be provided?|lock should be provided in the base|objective|
-|10.what are features are expected?|* storing money safely |functions|
-||* start and stop machinism
-|| *notify on detecting fake or defective note|
-||* notify on completely filing up of piggy bank|
+|10.what are features are expected?|* storing money safely|functions|
+||* start and stop machinism|
+ ||* notify on detecting fake or defective note|
+ || * notify on completely filing up of piggy bank|   
 
 
 
