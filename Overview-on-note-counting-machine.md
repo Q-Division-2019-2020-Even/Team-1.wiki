@@ -26,3 +26,5 @@ Not only are these currency counting machines time saving but extremely accurate
 The present generation of currency counting machines don't just look stylish but are intelligent too. Many machines these days recognize different denominations and give the total amount instead of just counting the notes. This method helps save more time.
 ![](https://www.picclickimg.com/d/l400/pict/322295156284_/Piggy-Bank-Cash-Coin-Can-for-Kids-Adults.jpg)
 
+
+
