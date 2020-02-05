@@ -13,9 +13,10 @@ Welcome to the problem-definition-phase wiki!
 |7.should be machine user friendly?|yes, it should be user friendly|objective|
 |8.should the piggy bank display the total amount present inside it?|yes, it should be able to display the total amount|funtions|
 |9.where should the lock up be provided?|lock should be provided in the base|objective|
-|11. what should be weight of the machine|it should be made sure that machine is light weighted|constraint|
-|10.machine should be portable or fixed at one place|it should be portable|objective|
-|12.what are features are expected?|* storing money safely|functions|
+|10. what should be weight of the machine|it should be made sure that machine is light weighted|constraint|
+|11.machine should be portable or fixed at one place|it should be portable|objective|
+|12.what would be capacity of note holding slot |maximum number of notes would be stored|objective|
+|13.what are features are expected?|* storing money safely|functions|
 ||* start and stop machinism|
  ||* notify on detecting fake or defective note|
  || * notify on completely filing up of piggy bank|   
