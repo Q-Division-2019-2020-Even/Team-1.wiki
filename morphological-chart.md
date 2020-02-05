@@ -6,4 +6,10 @@
 ![IMG_20200205_000423 (2)](https://user-images.githubusercontent.com/60086015/73778034-820e1a80-47b0-11ea-8c48-9de8830f8107.jpg)
 
 
+below are the identified and priortised odjectives
+  1.user friendly
+  2.time saver
+  3.accuracy
+  4.
+
 
