@@ -11,5 +11,5 @@ below are the identified and priortised odjectives
   2.time saver                                                                                                            
   3.accuracy                                                                                                              
   4.portable                                                                                                              
-
+  5.quantity of mnote storing slot
 
