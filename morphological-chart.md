@@ -6,6 +6,7 @@
 ### Concept 2.
 ![counter](https://user-images.githubusercontent.com/60085394/73961053-e7d5e000-4931-11ea-92ed-8281c75616c6.jpeg)
 ### Concept 3.
+![IMG_20200206_233337 (2)](https://user-images.githubusercontent.com/60086015/73965210-b3feb880-4939-11ea-81e4-17db2aad125d.jpg)
 
 
 below are the identified and priortised odjectives                                                                        
