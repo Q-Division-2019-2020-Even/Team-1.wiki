@@ -2,7 +2,7 @@
 ![morfological chart](https://user-images.githubusercontent.com/60085394/73960040-384c3e00-4930-11ea-9f14-c21d55e9396d.jpeg)
  ## Concept generation.
 ### Concept 1.
-![vru](https://user-images.githubusercontent.com/60085394/73773195-b92bfe00-47a7-11ea-9363-620869d57d47.jpeg)
+![IMG_20200206_233621 (2)](https://user-images.githubusercontent.com/60086015/73965389-10fa6e80-493a-11ea-84ed-f3d32b81691b.jpg)
 ### Concept 2.
 ![counter](https://user-images.githubusercontent.com/60085394/73961053-e7d5e000-4931-11ea-92ed-8281c75616c6.jpeg)
 ### Concept 3.
