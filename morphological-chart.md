@@ -9,7 +9,7 @@
 ![IMG_20200206_233337 (2)](https://user-images.githubusercontent.com/60086015/73965210-b3feb880-4939-11ea-81e4-17db2aad125d.jpg)
 
 
-below are the identified and priortised odjectives                                                                        
+### below are the identified and priortised odjectives                                                                        
   1.user friendly                                                                                              
   2.time saver                                                                                                            
   3.accuracy                                                                                                              
@@ -17,7 +17,7 @@ below are the identified and priortised odjectives
   5.quantity of money storing slot
 
 
-Asiign weightage for the stated ojectives
+## Asiign weightage for the stated ojectives
 |objectives|weightage|
 |-|-|
 |user friendly|7|
@@ -25,19 +25,20 @@ Asiign weightage for the stated ojectives
 |poratable|3|
 |quantity of money storing slot|5|
 |semi-automatic|4|
-|+score|4|0|5|
-|-score|1|0|1|
-|total|3|0|4|
 
-pugh chart
-|objectives|concept 1|concept 2|concept 3|
+## pugh chart
+|objective|concept 1|concept 2|concept 3|
 |-|-|-|-|
 |user friendly|+|datum|++|
 |time saver|-|datum|+|
 |portable|0|datum|0|
 |quantity of money storing slot|+|datum|-|
-|semi-automatic|+|datum|++|
-|+score|
+|semi_automatic|+|datum|++|
+|+score|3|0|5|
+|-score|1|0|1|
+|total|2|0|4|
+
+
 justification
 |concepts|objectives|score given|justification|
 |-|-|-|-|
@@ -45,7 +46,7 @@ justification
 ||user friendly|+|counts the notes efficiently|
 ||time saver|-|slow in counting the notes due the slow running of conveyor belt|
 ||portable|0|it is easy to port|
-||quantity of money storing slot|-|have excess space to store notes|
+||quantity of money storing slot|+|have excess space to store notes|
 ||semi_automatic|+|manual handling for notes by on and off mechanism|
 |concept 2||||
 ||user friendly|datum|counts the notes faster and quickly|
