@@ -24,8 +24,16 @@ Asiign weightage for the stated ojectives
 |time saver|8|
 |poratable|3|
 |quantity of money storing slot|5|
+|semi-automatic|4|
 
 pugh chart
 |objectives|concept 1|concept 2|concept 3|
+|-|-|-|-|
+|user friendly|+|datum|++|
+|time saver|-|datum|+|
+|poratable|0|datum|0|
+|quantity of money storing slot|+|datum|-|
+|semi-automatic|+|datum|++|
+
 
 
