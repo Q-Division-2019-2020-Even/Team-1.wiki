@@ -22,6 +22,10 @@ Asiign weightage for the stated ojectives
 |-|-|
 |user friendly|7|
 |time saver|8|
-|accuracy|9|
 |poratable|3|
 |quantity of money storing slot|5|
+
+pugh chart
+|objectives|concept 1|concept 2|concept 3|
+
+
