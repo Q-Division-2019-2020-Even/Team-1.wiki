@@ -16,3 +16,12 @@ below are the identified and priortised odjectives
   4.portable                                                                                                              
   5.quantity of money storing slot
 
+
+Asiign weightage for the stated ojectives
+|objectives|weightage|
+|-|-|
+|user friendly|7|
+|time saver|8|
+|accuracy|9|
+|poratable|3|
+|quantity of money storing slot|5|
