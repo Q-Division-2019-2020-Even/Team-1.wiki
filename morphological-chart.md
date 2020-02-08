@@ -62,3 +62,5 @@ justification
 ||portable|0|it is portable|
 ||quantity of money storing slot|-|it has comparatively less space for storing notes|
 ||semi_automatic|++|it senses the notes and is efficient in counting the notes|
+
+concept selected-concept 3
