@@ -5,7 +5,7 @@ Welcome to the problem-definition-phase wiki!
 |Questions|answer|objects/function/constraint|
 |-|-|-|
 |1. should the machine be automatic or manual?|the machine should be manual|objective|
-2.what should be the dimensions of the piggy bank?|the dimensions of the piggy bank should not exceed more than 4 inch in breadth, 5 inch in height, 10 inch in length|constraint|
+2.what should be the dimensions of the piggy bank?|the dimensions of the piggy bank should not exceed more than 4 inch in breadth, 6 inch in height, 10 inch in length|constraint|
 |3.what should be time required for counting of notes|the machine should be time saving|objective|
 |4.what could be the total cost for preparing piggy bank?|it should not exceed more than rupees 2000|constraint|
 |5.Need manual/automated lock up?|manual|objective|
