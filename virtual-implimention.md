@@ -14,3 +14,6 @@
 |11|platform|foam sheet|10 inch in length, 2 inch in breath, 10cm in thickness|1|cutting|
 |12|micro controller|arduino mega|AT2560|1|_|
 |13|Nuts and bolts|metallic|_|25|_|
+
+## Electronic Circuit Diagram
+
