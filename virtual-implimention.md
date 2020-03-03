@@ -14,7 +14,7 @@
 |11|platform|foam sheet|10 inch in length, 2 inch in breath, 10cm in thickness|1|cutting|
 |12|micro controller|arduino mega|AT2560|1|_|
 |13|Nuts and bolts|metallic|_|25|_|
-|14|colour sensor|Size: 28.4x28.4mm,Digital TTL,2.7V to 5.5V|1|_|
+|14|colour sensor|_|Size: 28.4x28.4mm,Digital TTL,2.7V to 5.5V|1|_|
 
 ## Electronic Circuit Diagram
 ![IMG_20200220_101133](https://user-images.githubusercontent.com/60086015/74901668-8bf76680-53c9-11ea-8a16-6796ee041d6f.jpg)
