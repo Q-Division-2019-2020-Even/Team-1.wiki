@@ -18,3 +18,4 @@
 ## Electronic Circuit Diagram
 ![IMG_20200220_101133](https://user-images.githubusercontent.com/60086015/74901668-8bf76680-53c9-11ea-8a16-6796ee041d6f.jpg)
 ## Flow Chart
+![](images.githubusercontent.com/60085394/75792404-ef06d700-5d93-11ea-8659-d800e02ba5e2.png))
