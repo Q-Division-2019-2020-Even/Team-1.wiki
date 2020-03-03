@@ -18,4 +18,3 @@
 ## Electronic Circuit Diagram
 ![IMG_20200220_101133](https://user-images.githubusercontent.com/60086015/74901668-8bf76680-53c9-11ea-8a16-6796ee041d6f.jpg)
 ## Flow Chart
-![githubflowchart.jpg.txt](https://github.com/Q-Division-2019-2020-Even/Team-1/files/4270408/githubflowchart.jpg.txt)
