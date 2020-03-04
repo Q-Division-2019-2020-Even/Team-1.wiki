@@ -5,7 +5,7 @@
 |-|-|-|-|-|-|
 |1|collecting chamber|acrylic sheet|9inch in length, 3 inch in breath, 3inch in height|1|cutting and bending|
 |2|body |acrylic sheet|10inch in length, 5inch in height, 4inch in breadth|1|cutting and bending|
-|3|IR sensor|_|3.3-5V, distance range 2-0cm|1|-|
+|3|IR sensor|_|3.3-5V, distance range 2-0cm|2|-|
 |4|relay|_|operating voltage 12V DC|1|_|
 |5|stepper motor|_|5V, frequency 10Hz|2|_|
 |6|gears|_|number of teeth=25|2|_|
@@ -21,4 +21,4 @@
 ## Electronic Circuit Diagram
 ![IMG_20200220_101133](https://user-images.githubusercontent.com/60086015/74901668-8bf76680-53c9-11ea-8a16-6796ee041d6f.jpg)
 ## Flow Chart
-![flow](https://user-images.githubusercontent.com/60085394/75793790-e0b9ba80-5d95-11ea-9376-df0437637730.jpg)
+![FLOW CHART jpg](https://user-images.githubusercontent.com/60086015/75841907-e8f51280-5df4-11ea-8018-36545efb01ce.png)
