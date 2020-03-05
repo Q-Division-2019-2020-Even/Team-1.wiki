@@ -19,6 +19,6 @@
 |14|colour sensor|_|Size: 28.4x28.4mm,Digital TTL,2.7V to 5.5V|1|_|
 
 ## Electronic Circuit Diagram
-![IMG_20200220_101133](https://user-images.githubusercontent.com/60086015/74901668-8bf76680-53c9-11ea-8a16-6796ee041d6f.jpg)
+
 ## Flow Chart
 ![FLOW CHART jpg](https://user-images.githubusercontent.com/60086015/75841907-e8f51280-5df4-11ea-8018-36545efb01ce.png)
