@@ -1,5 +1,10 @@
 ## 3D modelling.
-
+### TOP VIEW.
+![Screenshot (28)](https://user-images.githubusercontent.com/60085394/75989817-f1933900-5f19-11ea-8365-de5a852d4f9b.png)
+### SIDE VIEW.
+![Screenshot (29)](https://user-images.githubusercontent.com/60085394/75989830-f526c000-5f19-11ea-8510-d3d05268f09c.png) 
+### INNER VIEW.
+![Screenshot (30)](https://user-images.githubusercontent.com/60085394/75989835-f6f08380-5f19-11ea-8bd0-57af8bcd85b9.png)
 ## Bill of material
 |sl.no|Part name|Material with which the part is made up of|Specifications of the part|quantity required|fabrication process if needed|
 |-|-|-|-|-|-|
