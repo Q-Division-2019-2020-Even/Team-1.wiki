@@ -27,4 +27,5 @@
 ![Screenshot (4)](https://user-images.githubusercontent.com/60086015/75978432-7a06df00-5f04-11ea-89d0-761c2d9bc3f8.png)
 
 ## Flow Chart
+![Screenshot (6)](https://user-images.githubusercontent.com/60086015/76088494-2d8fd200-5fde-11ea-8269-bd2b716a8c6a.png)
 
