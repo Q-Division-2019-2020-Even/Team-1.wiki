@@ -29,3 +29,4 @@
 ## Flow Chart
 ![Screenshot (6)](https://user-images.githubusercontent.com/60086015/76088494-2d8fd200-5fde-11ea-8269-bd2b716a8c6a.png)
 
+[3D Model.zip](https://github.com/Q-Division-2019-2020-Even/Team-1/files/4487192/3D.Model.zip)
