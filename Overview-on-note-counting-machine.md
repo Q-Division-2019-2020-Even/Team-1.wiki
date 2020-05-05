@@ -1,4 +1,4 @@
-# Pertinent Information
+# 1)Pertinent Information
 ## introduction
 Science and technology have simplified our lives and day to day technological advances have helped in improving efficiency, productivity and accuracy. Cash counting machine is one such invention which has become an integral part of many retail shops, financial establishments and hotels today.
 ## Piggy bank
